@@ -1,0 +1,5 @@
+[
+  { "id": "r1", "building": "一教", "room": "101", "free": 24, "total": 60 },
+  { "id": "r2", "building": "二教", "room": "204", "free": 8, "total": 40 },
+  { "id": "r3", "building": "图书馆", "room": "三层东区", "free": 35, "total": 80 }
+]
