@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>校园自习室空位查询</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="head">
+      <h1>校园自习室空位查询</h1>
+      <select id="building-filter" aria-label="按教学楼筛选">
+        <option value="">全部教学楼</option>
+        <option value="一教">第一教学楼</option>
+        <option value="二教">第二教学楼</option>
+        <option value="图书馆">图书馆</option>
+      </select>
+    </header>
+    <section id="room-list" class="list"></section>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
